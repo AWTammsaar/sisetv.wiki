@@ -1,5 +1,5 @@
 # Setup guide
-SiseTV requires [Node.js](https://nodejs.org/en/download/) to run. Navigate to the installation folder and use
+SiseTV requires [Node.js](https://nodejs.org/en/download/) to run. After installing it, navigate to the installation folder and use
 
     npm install
 to install all the required dependencies.
