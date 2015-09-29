@@ -15,3 +15,9 @@ After running the server for the first time you will be created an admin account
     Username: admin
     Password: admin
 Open up the administration interface by going to (assuming port is 3000) `http://localhost:3000/admin`. You will be prompted to change your password on your first login. After that you are good to go!
+
+# Forgot your password?
+If you've forgotten the admin account password (or just want to change it for some reason), you can use the following command:
+
+    node app/pwchange.js [new password]
+After that **restart the server**.
